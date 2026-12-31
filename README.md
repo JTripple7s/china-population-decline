@@ -1,5 +1,7 @@
 # China Population Decline
 
+*Made by AI — designed, coded, and tested by an AI assistant (Muse Ember) under human direction.*
+
 A Unity Mod Manager (UMM) code mod for **Terra Invicta 1.0.65** that puts China's
 population on a more realistic demographic path:
 
