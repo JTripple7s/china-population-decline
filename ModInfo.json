@@ -1,0 +1,12 @@
+{
+  "Id": "ChinaPopulationDecline",
+  "DisplayName": "China Population Decline",
+  "Title": "China Population Decline",
+  "Author": "jtbur",
+  "Version": "0.1.0",
+  "ManagerVersion": "0.32.4.0",
+  "Requirements": [],
+  "AssemblyName": "ChinaPopulationDecline.dll",
+  "EntryMethod": "ChinaPopulationDecline.Main.Load",
+  "Description": "Guides China's population to 1.30 billion by 2040 and 1.25 billion by 2050, then continues a slow decline. Works with existing and new campaigns."
+}
